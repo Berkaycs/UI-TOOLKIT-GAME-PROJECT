@@ -1,0 +1,53 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="MainContainer" style="flex-grow: 1; background-color: rgba(0, 0, 0, 0); background-image: resource(&apos;img/background&apos;); display: flex;">
+        <ui:VisualElement name="UpperContainer" style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); flex-basis: 20%; flex-direction: row; justify-content: center; align-self: auto; align-items: center;">
+            <ui:VisualElement name="SeperatorLeft" style="flex-grow: 1; background-color: rgb(0, 0, 0); width: 25%; height: 5px;" />
+            <ui:Label text="Quizzy Icons" display-tooltip-when-elided="true" style="font-size: 80px; margin-right: 40px; margin-left: 40px; -unity-font: resource(&apos;Fonts/Praetorian_Academy_Regular&apos;); -unity-font-definition: ınitial;" />
+            <ui:VisualElement name="SeperatorRight" style="flex-grow: 1; background-color: rgb(0, 0, 0); width: 25%; height: 5px;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="MiddleContainer" style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); flex-basis: 20%;">
+            <ui:VisualElement style="flex-grow: 1; background-color: rgba(0, 0, 0, 0); justify-content: center; align-items: center;">
+                <ui:Label text="Question 1" display-tooltip-when-elided="true" name="QuestionCounter" style="font-size: 60px; -unity-font-style: bold; -unity-font-definition: ınitial; -unity-font: url(&apos;project://database/Assets/TextMesh%20Pro/Fonts/LiberationSans.ttf?fileID=12800000&amp;guid=e3265ab4bf004d28a9537516768c1c75&amp;type=3#LiberationSans&apos;);" />
+                <ui:Label text="Your answer was correct." display-tooltip-when-elided="true" name="AnswerIndicator" style="font-size: 40px; -unity-font-definition: ınitial; -unity-font: resource(&apos;Fonts/Chn_Prop_Arial_Normal&apos;); color: rgb(24, 120, 29); -unity-font-style: bold; visibility: hidden;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="LowerContainer" style="flex-grow: 1; background-color: rgba(0, 0, 0, 0); flex-direction: row;">
+            <ui:VisualElement name="IconContainer" style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); align-items: center; justify-content: center; flex-basis: 50%;">
+                <ui:VisualElement name="Scores" style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); width: 70%;">
+                    <ui:Label text="Score 123" display-tooltip-when-elided="true" name="MyScore" style="font-size: 30px; -unity-font-definition: ınitial; -unity-font: resource(&apos;Fonts/Barbie_MediumItalic&apos;); color: rgb(87, 29, 29);" />
+                </ui:VisualElement>
+                <ui:VisualElement name="IconBoard" style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); width: 70%; height: 70%; border-left-width: 10px; border-right-width: 10px; border-top-width: 10px; border-bottom-width: 10px; border-left-color: rgb(0, 0, 0); border-right-color: rgb(0, 0, 0); border-top-color: rgb(0, 0, 0); border-bottom-color: rgb(0, 0, 0); border-top-left-radius: 15px; border-bottom-left-radius: 15px; border-top-right-radius: 15px; border-bottom-right-radius: 15px;">
+                    <ui:VisualElement style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); width: 64px; height: 64px; background-image: resource(&apos;img/barcelona&apos;); position: absolute; top: 63px; left: 75px;" />
+                    <ui:VisualElement style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); width: 64px; height: 64px; background-image: resource(&apos;img/barcelona&apos;); position: absolute; top: 86px; left: 185px;" />
+                    <ui:VisualElement name="TestIcon" style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); width: 64px; height: 64px; background-image: resource(&apos;img/barcelona&apos;); position: absolute; top: 31px; left: 485px;" />
+                    <ui:VisualElement style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); width: 64px; height: 64px; background-image: resource(&apos;img/barcelona&apos;); position: absolute; top: 308px; left: 503px;" />
+                    <ui:VisualElement style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); width: 64px; height: 64px; background-image: resource(&apos;img/barcelona&apos;); position: absolute; top: 247px; left: 393px;" />
+                    <ui:VisualElement style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); width: 64px; height: 64px; background-image: resource(&apos;img/barcelona&apos;); position: absolute; top: 324px; left: 191px;" />
+                    <ui:VisualElement style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); width: 64px; height: 64px; background-image: resource(&apos;img/barcelona&apos;); position: absolute; top: 243px; left: 37px;" />
+                    <ui:VisualElement style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); width: 64px; height: 64px; background-image: resource(&apos;img/barcelona&apos;); position: absolute; top: 202px; left: 259px;" />
+                    <ui:VisualElement style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); width: 64px; height: 64px; background-image: resource(&apos;img/barcelona&apos;); position: absolute; top: 136px; left: 566px;" />
+                    <ui:VisualElement style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); width: 64px; height: 64px; background-image: resource(&apos;img/barcelona&apos;); position: absolute; top: 72px; left: 372px;" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="AnswerContainer" style="flex-grow: 1; background-color: rgba(0, 0, 0, 0); align-items: center; justify-content: center;">
+                <ui:VisualElement name="AnswerBoard" style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); width: 70%; height: 70%;">
+                    <ui:VisualElement name="TimeBar" style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); flex-basis: 10%;">
+                        <ui:Label text="30 sec" display-tooltip-when-elided="true" name="CounterLabel" style="color: rgb(195, 45, 45); -unity-font-style: bold; font-size: 30px;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="Hint" style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); flex-basis: 10%; flex-direction: row;">
+                        <ui:Label text="Hint 1 :" display-tooltip-when-elided="true" name="HintNum" style="font-size: 30px; flex-grow: 1;" />
+                        <ui:Button text="NEXT HINT" display-tooltip-when-elided="true" name="NextHintButton" style="font-size: 30px; background-color: rgb(0, 0, 0); color: rgb(255, 255, 255); padding-left: 20px; padding-right: 20px; padding-top: 15px; padding-bottom: 15px; border-top-left-radius: 15px; border-bottom-left-radius: 15px; border-top-right-radius: 15px; border-bottom-right-radius: 15px; -unity-font-definition: ınitial; -unity-font: url(&apos;project://database/Assets/TextMesh%20Pro/Fonts/LiberationSans.ttf?fileID=12800000&amp;guid=e3265ab4bf004d28a9537516768c1c75&amp;type=3#LiberationSans&apos;);" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="QuestionText" style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); flex-basis: 30%;">
+                        <ui:Label text="Little Start Text" display-tooltip-when-elided="true" name="Hint" style="font-size: 30px; -unity-font-style: normal; -unity-font-definition: ınitial; -unity-font: resource(&apos;Fonts/Barbie_MediumItalic&apos;);" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="DropContainer" style="flex-grow: 0; background-color: rgba(0, 0, 0, 0); flex-basis: 50%; justify-content: center; align-items: center; border-left-width: 5px; border-right-width: 5px; border-top-width: 5px; border-bottom-width: 5px; border-left-color: rgb(0, 0, 0); border-right-color: rgb(0, 0, 0); border-top-color: rgb(0, 0, 0); border-bottom-color: rgb(0, 0, 0);">
+                        <ui:VisualElement name="DropBox" style="flex-grow: 0; background-color: rgb(229, 53, 53); width: 25%; height: 60%; border-top-left-radius: 20px; border-bottom-left-radius: 20px; border-top-right-radius: 20px; border-bottom-right-radius: 20px;" />
+                        <ui:Label text="Drag your answer here" display-tooltip-when-elided="true" style="font-size: 30px;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="DragArea" style="flex-grow: 1; background-color: rgba(0, 0, 0, 0); display: none; flex-basis: auto; position: absolute; height: 1078px; width: 1920px;" />
+</ui:UXML>
